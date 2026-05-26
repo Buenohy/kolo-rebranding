@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
-import { Manrope, Lora } from 'next/font/google';
+import { Manrope, Lora, Geist } from 'next/font/google';
 import './globals.css';
+import { cn } from '@/lib/utils';
+import { ThemeProvider } from '@/components/theme-provider';
 
-const manropeSans = Manrope({
-  subsets: ['latin'],
-  variable: '--font-sans',
-});
+const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
 
 const loraSerif = Lora({
   subsets: ['latin'],
@@ -25,9 +24,24 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${manropeSans.variable} ${loraSerif.variable} h-full antialiased`}
+      className={cn(
+        'h-full',
+        'antialiased',
+        loraSerif.variable,
+        'font-sans',
+        geist.variable,
+      )}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          {children}
+        </ThemeProvider>
+      </body>
     </html>
   );
 }
