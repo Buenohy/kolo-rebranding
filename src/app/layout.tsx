@@ -3,6 +3,7 @@ import { Manrope, Lora, Geist } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { ThemeProvider } from '@/components/theme-provider';
+import { NavMenu } from '@/components/nav-menu';
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
 
@@ -39,6 +40,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
+          <NavMenu />
           {children}
         </ThemeProvider>
       </body>
