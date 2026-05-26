@@ -58,7 +58,7 @@ export function NavMenu() {
   return (
     <NavigationMenu>
       <NavigationMenuList>
-        <NavigationMenuItem>
+        <NavigationMenuItem className="flex items-center justify-center">
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
             <Image
               className="dark:invert"
@@ -69,6 +69,7 @@ export function NavMenu() {
               priority
             />
           </NavigationMenuLink>
+          <span>Kolo</span>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuTrigger>Pricing</NavigationMenuTrigger>
