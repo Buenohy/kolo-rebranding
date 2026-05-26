@@ -1,3 +1,4 @@
+import { CardDesc } from '@/components/card-description';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
@@ -74,6 +75,20 @@ export default function Home() {
               <CardFooter className="flex-col gap-2"></CardFooter>
             </Card>
           </div>
+        </div>
+        <div className="flex gap-9 bg-muted">
+          <CardDesc />
+          <CardDesc />
+          <CardDesc />
+        </div>
+        <div className="flex flex-col gap-3.5">
+          <p>And the other half of the problem</p>
+          <h2>A sharp synthesis. Not a flood of data.</h2>
+          <p>
+            Most platforms throw charts, ratios and headlines at you and call it
+            research. Kolo does the reading first — then writes back the few
+            things that actually matter, in plain English.
+          </p>
         </div>
       </main>
     </div>
