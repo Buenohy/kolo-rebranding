@@ -1,5 +1,3 @@
-import React from 'react';
-
 export function CardDesc() {
   return (
     <div className="flex flex-col gap-3.5">
